@@ -17,9 +17,9 @@ import {
 } from '@/components/ui/select';
 
 const paymentLinks = {
-  basic: 'https://pdf-tech-2.myshopify.com/products/digital-pdf?variant=47738100941030',
-  standard: 'https://pdf-tech-2.myshopify.com/products/digital-pdf-1?variant=48126459117798',
-  premium: 'https://pdf-tech-2.myshopify.com/products/digital-pdf-2?variant=48127271403750',
+  basic: 'https://buy.stripe.com/cNidRae595TabYo1no0Fi00',
+  standard: 'https://buy.stripe.com/5kQdRa1in95md2s1no0Fi01',
+  premium: 'https://buy.stripe.com/dRmcN6e591CU3rSfee0Fi02',
 };
 
 export default function BookingPage() {
@@ -178,17 +178,17 @@ export default function BookingPage() {
                       <SelectItem
                         value="basic"
                       >
-                        Basic — £35
+                        Basic — £40
                       </SelectItem>
                       <SelectItem
                         value="standard"
                       >
-                        Standard — £45
+                        Standard — £50
                       </SelectItem>
                       <SelectItem
                         value="premium"
                       >
-                        Premium — £55
+                        Premium — £60
                       </SelectItem>
                     </SelectContent>
                   </Select>
